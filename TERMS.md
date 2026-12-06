@@ -1,0 +1,47 @@
+# Afterburner Dispatch Cloud DRM & SaaS Terms of Service
+
+**Effective Date:** November 30, 2026
+**Operator:** Alexander Leard d/b/a **Regal Artistic Avenue** (a small business based in California, United States)
+**Contact:** `Admin@Flyfantasyair.Net`
+
+By installing, activating, or purchasing a license for **Afterburner Dispatch** for phpVMS v7, you agree to these Terms of Service, the Proprietary Source-Available `LICENSE`, and our `PRIVACY.md` Data Protection Policy.
+
+---
+
+## 1. Eligibility & Account Responsibility
+* The Afterburner Dispatch Cloud DRM Portal and paid licensing services are intended for virtual airline administrators aged **18 or older** (or operating with verifiable parental/guardian consent; never for children under 13 in compliance with the U.S. Children's Online Privacy Protection Act, **COPPA**).
+* You are responsible for safeguarding your license key, portal access, and Discord webhook URLs.
+
+## 2. Licensing Tiers & Domain Binding
+* **Tier 1 (Basic / Free):** Includes core route requests and scheduled feature drops per the baked-in `DropSchedule.php` timetable.
+* **Tier 2 (Executive) & Tier 3 (Flagship):** Unlock cloud-gated features, automated dispatch tools, and Flagship exclusives (including PaxStudio Bridge and Pre-Release channel access) for **one (1) bound VA domain** per license key.
+* **Domain Transfers:** Self-service domain transfers are available through the Afterburner Dispatch Customer Portal (`/afterburner-portal`), subject to reasonable anti-abuse limits.
+
+## 3. Billing, Trials, Auto-Renewal (California ARL) & Refunds
+* **7-Day Executive Trial:** Limited to one (1) trial per VA domain.
+* **Payment Processing:** Payments are processed securely by third-party PCI-DSS compliant processors (**Square** or **PayPal**). We never receive or store your full credit card or bank account numbers.
+* **Recurring Subscriptions (California Automatic Renewal Law Disclosure):** If you select a recurring monthly or annual plan, you will be clearly shown the recurring price, billing interval, and renewal terms before checkout. We send automated renewal reminder emails prior to expiration, and you may cancel recurring billing online at any time before your next billing date so you will not be charged again.
+* **Refunds:** Because digital license keys and cloud entitlements are provisioned immediately upon payment, refunds are evaluated on a case-by-case basis within **7 days of purchase** if a verified technical incompatibility prevents the module from functioning on a supported PHP 8.3.36+ / phpVMS v7 environment.
+
+## 4. Cloud API Availability & 72-Hour Offline Grace
+* Afterburner Dispatch Cloud DRM caches Ed25519-signed entitlements locally on your server for **72 hours**, allowing your VA to continue operating smoothly during brief network maintenance.
+* An active internet connection is required for initial activation, license verification, FlightAware/Discord cloud proxies, and 1-click updates.
+
+## 5. Data Storage, Security & Privacy (California & US Laws)
+* Our data collection, encryption, retention, and California/US privacy rights (including **CalOPPA** and voluntary **CCPA/CPRA** protections) are governed by **`PRIVACY.md`**, which is incorporated by reference into these Terms.
+
+## 6. Acceptable Use, Abuse & Revocation
+* Attempting to strip DRM checks, tamper with `DropSchedule.php`, share keys across multiple VAs, or flood the `AfterburnerServer` API may result in immediate key suspension or revocation without refund.
+
+## 7. Governing Law, Venue & Updates to Terms
+* These Terms are governed by the laws of the **State of California** and applicable **United States federal laws**, without regard to conflict-of-law rules. Any disputes shall be resolved in the state or federal courts of California, USA.
+* We may update these Terms and `PRIVACY.md` as new features are introduced. Material changes will be reflected by an updated Effective Date and release notes.
+
+## 8. Geographic Availability, Supported Flight Simulator Markets & Export Compliance
+* **Supported Countries & Regions:** Afterburner Dispatch and Afterburner Server are commercially available for purchase, activation, and use in countries and territories where supported desktop and console flight simulators (**Microsoft Flight Simulator 2020**, **Microsoft Flight Simulator 2024**, **Prepar3D v5 / v6**, and **X-Plane 11 / 12**) are or were legally distributed via official storefronts (Microsoft Store/Xbox, Steam, Laminar Research, and Lockheed Martin), including:
+  * **North America:** United States (including Puerto Rico and U.S. territories), Canada, Mexico.
+  * **Europe & UK:** United Kingdom, Ireland, France, Germany, Netherlands, Belgium, Luxembourg, Austria, Switzerland, Liechtenstein, Spain, Portugal, Italy, Greece, Malta, Cyprus, Denmark, Norway, Sweden, Finland, Iceland, Poland, Czech Republic, Slovakia, Hungary, Romania, Bulgaria, Croatia, Slovenia, Estonia, Latvia, Lithuania, Serbia, Montenegro, North Macedonia, Bosnia & Herzegovina, Albania, Moldova, Ukraine (excluding embargoed/occupied regions below), Georgia, Armenia, Turkey.
+  * **Asia-Pacific:** Australia, New Zealand, Japan, South Korea, Taiwan, Hong Kong SAR, Singapore, Malaysia, Thailand, Philippines, Indonesia, Vietnam, India, Sri Lanka, Pakistan.
+  * **Latin America & Caribbean:** Brazil, Argentina, Chile, Colombia, Peru, Ecuador, Uruguay, Paraguay, Bolivia, Panama, Costa Rica, Guatemala, Honduras, El Salvador, Nicaragua, Dominican Republic, Jamaica, Trinidad and Tobago, Bahamas, Barbados.
+  * **Middle East & Africa:** United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, Jordan, Israel, Egypt, Morocco, Tunisia, Algeria, South Africa, Kenya, Nigeria, Ghana.
+* **U.S. Export Controls & Sanctions Compliance (OFAC / EAR):** Because Regal Artistic Avenue operates in the United States, you represent and warrant that you are not located in, organized under the laws of, or ordinarily resident in any comprehensively embargoed or sanctioned jurisdiction under U.S. **OFAC** or **EAR** regulations—including **Cuba**, **Iran**, **North Korea (DPRK)**, and the **Crimea, Donetsk, and Luhansk regions of Ukraine**—nor are you on any U.S. Government restricted party list (such as the SDN or Entity List). Purchase, activation, or commercial transactions from **Russia**, **Belarus**, **Syria**, or other jurisdictions subject to targeted U.S. sanctions or payment-processor (Square/PayPal) restrictions are also prohibited where restricted by applicable law.
