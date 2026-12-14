@@ -57,7 +57,7 @@ See **[Optional Features & Companion Bridge Configuration](ADMIN-GUIDE.md#option
 ## Installation & Updating
 
 ### First-Time Installation (Recommended: Mini Installer)
-1. Download **`AfterburnerDispatch-v4.18.11-Mini-Installer-DRM.zip`** (or the full **`AfterburnerDispatch-phpvms7-module-v4.18.17-php83-DRM-Client.zip`**) from [GitHub Releases](https://github.com/ffpoke/phpvms7-AfterburnerDispatch/releases).
+1. Download **`AfterburnerDispatch-v4.18.17-Mini-Installer-DRM.zip`** (or the full **`AfterburnerDispatch-phpvms7-module-v4.18.17-php83-DRM-Client.zip`**) from [GitHub Releases](https://github.com/ffpoke/phpvms7-AfterburnerDispatch/releases).
 2. Extract into `/modules/AfterburnerDispatch` so `module.json` sits at `/modules/AfterburnerDispatch/module.json`. *(Never leave `_BAK` folders inside `/modules/`.)*
 3. Clear cache in **Admin → Maintenance** (`php artisan optimize:clear`) and open **`/admin/afterburner`**.
 4. If using the Mini Installer, verify all server & required companion checks (`DisposableBasic`) pass, then click **Install Full Afterburner Dispatch Client**.
